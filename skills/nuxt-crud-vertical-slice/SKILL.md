@@ -1,6 +1,7 @@
 ---
 name: nuxt-crud-vertical-slice
-description: Use when building or reviewing an admin/enterprise CRUD resource in Nuxt 4 with Nuxt UI — a list table plus create/edit form backed by Nitro API routes. Covers the full vertical slice end to end: one shared schema, server-side validation and permission checks, URL-synced table state (pagination/filter/sort), form dirty-checking, optimistic updates with rollback, and tests. Trigger on requests like "add a products admin page", "build CRUD for X", "data table with filters", or when generated CRUD code duplicates validation, loses table state on refresh, or trusts client-side permissions.
+description: >-
+  Use when building or reviewing an admin/enterprise CRUD resource in Nuxt 4 with Nuxt UI — a list table plus create/edit form backed by Nitro API routes. Covers the full vertical slice end to end: one shared schema, server-side validation and permission checks, URL-synced table state (pagination/filter/sort), form dirty-checking, optimistic updates with rollback, and tests. Trigger on requests like "add a products admin page", "build CRUD for X", "data table with filters", or when generated CRUD code duplicates validation, loses table state on refresh, or trusts client-side permissions.
 ---
 
 # Nuxt 4 Enterprise CRUD — Vertical Slice
